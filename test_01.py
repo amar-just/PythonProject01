@@ -24,7 +24,7 @@ class TestLogin:
         self.lp.login_button().click()
         time.sleep(3)
         print('1')
-        if self.lp.profile_button().is_displayed():
+        if self.lp.profile_button().is_displayed() == True:
             assert True
         else:
             assert False
