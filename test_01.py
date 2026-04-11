@@ -26,6 +26,7 @@ class TestLogin:
         time.sleep(1)
         time.sleep(0.1)
         time.sleep(0.1)
+        time.sleep(0.1)
         print('1')
         if self.lp.profile_button().is_displayed():
             assert True
