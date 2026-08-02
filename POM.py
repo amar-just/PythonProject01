@@ -7,7 +7,8 @@ class LoginPage:
 
     username_xpath = (By.NAME, 'user-name')
     password_xpath = (By.NAME, 'password')
-    login_button_xpath = (By.ID, "login-button")
+    login_button_xpath = (By.ID, "login-button
+    ab = 45
     profile_button_class = (By.CLASS_NAME, 'bm-burger-button')
 
     def __init__(self, driver):
