@@ -10,3 +10,4 @@ for i in name.split():
 print(result)
 amar = 0
 # print(result.strip())
+ajay = 100
