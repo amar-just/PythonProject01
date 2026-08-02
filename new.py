@@ -8,4 +8,5 @@ for i in name.split():
         result = item + result
     v+= result + ' '
 print(result)
+amar = 0
 # print(result.strip())
