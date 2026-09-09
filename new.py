@@ -24,4 +24,25 @@
 # b = sorted(a,key=lambda a: a[2] ,reverse=True )
 # print(b)
 
-ajay = 100
+# ajay = 100
+
+
+a = 'aisbdfinnsdfjnsmar'
+
+# print(list(filter(lambda item : item in ["a",'m','a','r'],a)))
+
+
+# v = [(s, d) for s, d in enumerate(a)]
+# print(v)
+
+# b = set()
+# for i in a:
+#     if i not in b:
+#         b.add(i)
+# print(b)
+c = set(a)
+print(c)
+day = 49
+c = c.add(23)
+c = c.add(40)
+print(c)
