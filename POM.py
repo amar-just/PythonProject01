@@ -3,7 +3,7 @@ import time #added directly to main by amar on 06.12.26
 
 class LoginPaget:
     demo_var = None
-    username_xpath = (By.NAME, 'user-name')
+    username_xpath = (By.amar, 'dummy-name')
 
 
 
