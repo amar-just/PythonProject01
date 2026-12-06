@@ -41,6 +41,14 @@ from urllib3 import request
 #     if i not in b:
 #         b.add(i)
 # print(b)
+c = set(a)
+print(c)
+day = 49
+c = c.add(23)
+c = c.add(40)
+print(c)
+print("Amar will be top level automation Engineer")
+
 # c = set(a)
 # print(c)
 # day = 49
