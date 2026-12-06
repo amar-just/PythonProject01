@@ -1,4 +1,6 @@
 '''this is added by other person'''
+from selenium.webdriver.common.by import By
+from urllib3 import request
 
 # name = "amar jujgar"
 # v = ''
@@ -27,7 +29,6 @@
 # ajay = 100
 
 
-a = 'aisbdfinnsdfjnsmar'
 
 # print(list(filter(lambda item : item in ["a",'m','a','r'],a)))
 
@@ -47,3 +48,38 @@ c = c.add(23)
 c = c.add(40)
 print(c)
 print("Amar will be top level automation Engineer")
+
+# c = set(a)
+# print(c)
+# day = 49
+# c = c.add(23)
+# c = c.add(40)
+# print(c)
+# print("Amar will be top level automation Engineer")
+
+from selenium import webdriver
+# url = 'https://www.sreenidhirajakrishnan.com/practice?fbclid=PAT01DUAUbZVRwZG9mAmV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpyYX9HC1_q3-OzTSTWPMABaXS0KWlK-YH5PXfK2P5WnuIoPwi0adDuKj4GZT_aem_m_P3q1VrvaIqzIstHRpUMQ#section-6'
+# driver = webdriver.Chrome(url)
+# disappear_btn_xpath = driver.find_element(By.XPATH, '//*[@id= "disappear-btn" and contains(text(),"Click to make me disappear")]' )
+#
+# if disappear_btn_xpath.is_displayed():
+#     disappear_btn_xpath.click()
+#     if not disappear_btn_xpath.is_displayed():
+#         print("button is clicked and not displayed to screen")
+
+# import requests
+# driver = webdriver.Chrome()
+# driver.get("https://seleniumbase.io/demo_page")
+# links = driver.find_elements(By.TAG_NAME, "a")
+# for item in links:
+#     href = item.get_attribute("href")
+#     response_status = requests.get(href)
+#     if response_status.status_code >= 200:
+#         print("this is an broken link")
+
+
+a = 'aisbdfinnsdfjnsmar'
+for i in a:
+    # if a.count(i) <=1:
+    #     print(i)
+    print(i +" : ",a.count(i))
