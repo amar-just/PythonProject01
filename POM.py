@@ -1,5 +1,5 @@
 from selenium.webdriver.common.by import By
-
+import time #added directly to main by amar on 06.12.26
 
 class LoginPage:
 
