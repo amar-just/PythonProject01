@@ -4,7 +4,8 @@ from selenium.webdriver.common.by import By
 class LoginPage:
 
 
-
+#added line 
+    deomo_Var = None
     username_xpath = (By.NAME, 'user-name')
     password_xpath = (By.NAME, 'password')
     login_button_xpath = (By.ID, "login-button
